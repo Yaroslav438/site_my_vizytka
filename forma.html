@@ -3,7 +3,7 @@
     <head>
     <meta charset="utf-8">
     <link rel="stylesheet" href="style.css">
-    <title>Сайт-візитка</title>>
+    <title>Сайт-візитка</title>
     </head>
     <body>
         <header class="menu">
@@ -13,7 +13,7 @@
                     <li><a href= "Index.html">Головна</a></li>
                     <li><a href= "about_me.html">Про мене</a></li>
                     <li><a href="gallery.html">Галерея</a></li>
-                    <li><a href="schefule.html">Мій розклад</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
                 </ul>
             </nav>
         </header>
@@ -24,10 +24,10 @@
          </div>
          <div class="right">
            <h2>Форма зворотнього зв'язку</h2>
-           <form>
-             <input type="text" placeholder="Name">
-             <input type="email" placeholder="Email">
-             <textarea type="textarea" placeholder="Text"></textarea><br>
+           <form action="https://formspree.io/f/mvzbnrgd" method="POST">
+             <input required type="text" name="name" placeholder="Name">
+             <input required type="email" name="email" placeholder="Email">
+             <textarea required type="textarea" name="text" placeholder="Text"></textarea><br>
              <button type="submit">Відправити</button>
           </form>
         </div>

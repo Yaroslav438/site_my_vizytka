@@ -3,7 +3,7 @@
     <head>
     <meta charset="utf-8">
     <link rel="stylesheet" href="style.css">
-    <title>Сайт-візитка</title>>
+    <title>Сайт-візитка</title>
     </head>
     <body>
         <header class="menu">
@@ -13,19 +13,88 @@
                     <li><a href= "Index.html">Головна</a></li>
                     <li><a href= "about_me.html">Про мене</a></li>
                     <li><a href="gallery.html">Галерея</a></li>
-                    <li><a href="schefule.html">Мій розклад</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
                 </ul>
             </nav>
         </header>
-        <div>
-    <p><b>Прізвище там ім'я:</b> Ярослав Бабенко </p>
-    <p><b>Вік:</b> 13 </p>
-    <p><b>Дата народження:</b> 05.09.2012 </p>
-    <p><b>Місто:</b>Харків</p>
-    <p><b>Хобі та захоплення:</b>комп'ютерні ігри та спорт</p>
-    <p><b>Мій улюблений фільм:</b>всі частини Гаррі Поттеру</p>
-    <p><b>Що мене надихає:</b>ігри, їжа, гроші </p>
-    <p><b>Чого хочу навчитися цього року:</b>навчитися програмуванню</p>
-    <p><b>Цікавий факт про мене:</b> я займаюсь плаванням вже 7 років </p>
-
+        <div class="btn-click">
+        <button onclick="translateUA()">UA</button>
+        <button onclick="translateEN()">EN</button>
+        </div>
+    <div class="about_me" id="about-me">
+    <div class="personal">
+        <p><b>Прізвище та ім'я:</b> Ярослав Бабенко</p>
+        <p><b>Вік:</b> 13</p>
+        <p><b>Дата народження:</b> 05.09.2012</p>
+        <p><b>Місто:</b> <a onClick="goToMap()" href="location.html">Харків</a>— тут я живу, ходжу до школи, зустрічаю друзів та займаюся спортом.</p>
+        <img class="avatar" src="photo_2025-05-05_17-18-07.jpg">
+    </div>
+    <div class="hobbies">
+        <p><b>Хобі та захоплення:</b> комп'ютерні ігри та спорт — я проводжу багато часу за іграми, зараз я активно граю в GTA V, але також люблю плавання і кікбоксинг, щоб залишатися активним та сильним</p>
+    </div>
+    <div class="favorites">
+        <p><b>Мій улюблений фільм:</b> всі частини Гаррі Поттеру — я переглядаю їх знову і знову, захоплюючись магією та пригодами героїв.</p>
+    </div>
+    <div class="nathnennya">
+        <p><b>Що мене надихає:</b> ігри, їжа, гроші — вони мотивують мене пробувати нові речі, ставати кращим і досягати своїх цілей.</p>
+        <p><b>Чого хочу навчитися цього року:</b> навчитися програмуванню — я хочу розуміти, як створюються сайти, ігри та програми, і поступово самостійно створювати свої проєкти.</p>
+    </div>
+    <div class="fakt">
+        <p><b>Цікавий факт про мене:</b> я займаюсь плаванням вже 7 років — це допомагає мені бути витривалим, підтримувати фізичну форму і розвивати терпіння та силу волі.</p>
+    </div>
 </div>
+<script>
+    function goToMap() {
+        window.alert("Ви зараз перейдите на сторінку з локацією мого міста");
+    }
+    function translateEN() {
+        document.getElementById("about-me").innerHTML = `
+        <div class="personal">
+    <p><b>Last name and First name:</b> Yaroslav Babenko</p>
+    <p><b>Age:</b> 13</p>
+    <p><b>Date of birth:</b> 05.09.2012</p>
+    <p><b>City:</b> <a href="location.html">Kharkiv</a> — this is where I live, go to school, meet friends, and do sports.</p>
+    <img class="avatar" src="photo_2025-05-05_17-18-07.jpg">
+</div>
+<div class="hobbies">
+    <p><b>Hobbies and interests:</b> computer games and sports — I spend a lot of time gaming, currently I'm actively playing GTA V, but I also love swimming and kickboxing to stay active and strong.</p>
+</div>
+<div class="favorites">
+    <p><b>My favorite movie:</b> all parts of Harry Potter — I watch them over and over again, fascinated by the magic and adventures of the heroes.</p>
+</div>
+<div class="nathnennya">
+    <p><b>What inspires me:</b> games, food, money — they motivate me to try new things, become better, and achieve my goals.</p>
+    <p><b>What I want to learn this year:</b> learn programming — I want to understand how websites, games, and programs are created, and gradually start creating my own projects.</p>
+</div>
+<div class="fakt">
+    <p><b>Interesting fact about me:</b> I've been swimming for 7 years — it helps me stay enduring, maintain physical fitness, and develop patience and willpower.</p>
+</div>`
+}
+</script>
+<script>
+    function translateUA() {
+        document.getElementById("about-me").innerHTML = `
+        <div class="personal">
+    <p><b>Прізвище та Ім'я:</b> Ярослав Бабенко</p>
+    <p><b>Вік:</b> 13</p>
+    <p><b>Дата народження:</b> 05.09.2012</p>
+    <p><b>Місто:</b> <a href="location.html">Харків</a> — тут я живу, ходжу до школи, зустрічаю друзів та займаюся спортом.</p>
+    <img class="avatar" src="photo_2025-05-05_17-18-07.jpg">
+</div>
+<div class="hobbies">
+    <p><b>Хобі та захоплення:</b> комп'ютерні ігри та спорт — я проводжу багато часу за іграми, зараз я активно граю в GTA V, але також люблю плавання і кікбоксинг, щоб залишатися активним та сильним</p>
+</div>
+<div class="favorites">
+    <p><b>Мій улюблений фільм:</b> всі частини Гаррі Поттеру — я переглядаю їх знову і знову, захоплюючись магією та пригодами героїв.</p>
+</div>
+<div class="nathnennya">
+    <p><b>Що мене надихає:</b> ігри, їжа, гроші — вони мотивують мене пробувати нові речі, ставати кращим і досягати своїх цілей.</p>
+    <p><b>Чого хочу навчитися цього року:</b> навчитися програмуванню — я хочу розуміти, як створюються сайти, ігри та програми, і поступово самостійно створювати свої проєкти.</p>
+</div>
+<div class="fakt">
+    <p><b>Цікавий факт про мене:</b> я займаюся плаванням вже 7 років — це допомагає мені бути витривалим, підтримувати фізичну форму і розвивати терпіння та силу волі.</p>
+</div>`
+    }
+</script>
+    </body>
+</html>
